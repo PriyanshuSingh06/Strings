@@ -27,7 +27,7 @@ public class StringCompress {
 
     public static void main(String[] args) {
 
-        String str = "aaaabbbccdddcccc";
+        String str = "aaae";
         System.out.println(Compress.CountFreq(str));
 
     }
